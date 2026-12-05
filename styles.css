@@ -3,7 +3,7 @@
   --bg-elevated: #12151f;
   --bg-panel: #171b28;
   --line: rgba(232, 230, 240, 0.1);
-  --text: #e8e6f0;
+  --text: #e0e0e0;
   --muted: #9aa0b5;
   --pink: #ff4d8d;
   --pink-soft: rgba(255, 77, 141, 0.18);
@@ -11,8 +11,9 @@
   --green-soft: rgba(182, 255, 77, 0.14);
   --copper: #c9a46c;
   --max: 1080px;
-  --font-display: "Instrument Serif", Georgia, serif;
-  --font-body: "Sora", system-ui, sans-serif;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-nav: "Exo 2", system-ui, sans-serif;
+  --font-body: "Rajdhani", system-ui, sans-serif;
 }
 
 *,
@@ -33,6 +34,8 @@ body {
   background: var(--bg);
   line-height: 1.65;
   font-size: 16px;
+  font-weight: 300;
+  letter-spacing: 1px;
   min-height: 100vh;
   overflow-x: hidden;
 }
@@ -87,8 +90,10 @@ img {
 
 .brand {
   font-family: var(--font-display);
-  font-size: 1.35rem;
-  letter-spacing: 0.01em;
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
 }
 
 .nav {
@@ -107,8 +112,10 @@ img {
 }
 
 .nav a {
-  font-size: 0.82rem;
-  letter-spacing: 0.06em;
+  font-family: var(--font-nav);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 2px;
   text-transform: uppercase;
 }
 
@@ -119,9 +126,10 @@ img {
 }
 
 .nav-cta {
-  font-size: 0.82rem;
+  font-family: var(--font-nav);
+  font-size: 14px;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 2px;
   text-transform: uppercase;
   color: #071008;
   background: var(--green);
@@ -177,8 +185,11 @@ img {
 .brand-line {
   display: block;
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 8vw, 5.4rem);
-  line-height: 0.95;
+  font-size: clamp(1.85rem, 4.5vw, 2.5rem);
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  line-height: 1.15;
   margin-bottom: 1rem;
   background: linear-gradient(120deg, #fff 20%, var(--pink) 55%, var(--green) 100%);
   -webkit-background-clip: text;
@@ -189,11 +200,14 @@ img {
 .headline {
   display: block;
   font-family: var(--font-display);
-  font-weight: 400;
-  font-size: clamp(2rem, 5.5vw, 3.4rem);
-  line-height: 1.12;
-  max-width: 14ch;
+  font-weight: 300;
+  font-size: clamp(1.55rem, 3.8vw, 2.35rem);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  line-height: 1.25;
+  max-width: 22ch;
   color: var(--text);
+  margin-bottom: 1.25rem;
 }
 
 .lede {
@@ -315,10 +329,13 @@ img {
 .section-head h2,
 .contact-panel h2 {
   font-family: var(--font-display);
-  font-size: clamp(2rem, 4vw, 3rem);
-  font-weight: 400;
-  line-height: 1.15;
-  max-width: 16ch;
+  font-size: clamp(1.55rem, 3.2vw, 2.25rem);
+  font-weight: 300;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  line-height: 1.25;
+  max-width: 22ch;
+  margin-bottom: 1.25rem;
 }
 
 .section-copy {
@@ -353,9 +370,12 @@ img {
 .service h3,
 .demo h3,
 .process-list h3 {
-  font-size: 1.05rem;
-  font-weight: 600;
-  margin-bottom: 0.55rem;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 0.7rem;
 }
 
 .service p,
@@ -386,7 +406,9 @@ img {
 
 .step {
   font-family: var(--font-display);
-  font-size: 1.5rem;
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: 2px;
   color: var(--green);
   line-height: 1;
   min-width: 2.2rem;
