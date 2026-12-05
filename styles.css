@@ -358,7 +358,11 @@ img {
 
 .section-alt > .section-head,
 .section-alt > .process-list,
-.section-alt > .faq-list {
+.section-alt > .faq-list,
+.section-alt > .service-grid,
+.section-alt > .demo-grid,
+.section-alt > .learn-grid,
+.section-alt > .portfolio-list {
   width: min(var(--max), 100%);
   margin-inline: auto;
 }
@@ -447,7 +451,8 @@ img {
   line-height: 1.65;
 }
 
-.process-list {
+.process-list,
+.portfolio-list {
   list-style: none;
   display: grid;
   gap: 1px;
@@ -456,7 +461,8 @@ img {
   border: 1px solid var(--line);
 }
 
-.process-list li {
+.process-list li,
+.portfolio-list li {
   display: grid;
   grid-template-columns: auto 1fr;
   gap: 1rem;
@@ -465,6 +471,74 @@ img {
   border: 0;
   border-radius: 0;
   background: var(--band);
+}
+
+.portfolio-list li:hover {
+  background: var(--violet-pale);
+}
+
+.portfolio-list h3,
+.learn-card h3 {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+  color: var(--ink);
+}
+
+.portfolio-list p {
+  color: var(--muted);
+  font-size: 0.98rem;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.learn-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 2.25rem;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.learn-card {
+  padding: 1.4rem 1.25rem 1.5rem;
+  background: var(--band);
+}
+
+.learn-card:hover {
+  background: var(--violet-pale);
+}
+
+.learn-label {
+  font-family: var(--font-nav);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--violet-mid);
+  margin-bottom: 0.85rem;
+}
+
+.learn-links {
+  list-style: none;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.learn-links a {
+  color: var(--violet-deep);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.learn-links a:hover {
+  color: var(--ink);
 }
 
 .step {
@@ -584,14 +658,16 @@ img {
   }
 
   .service-grid,
-  .demo-grid {
+  .demo-grid,
+  .learn-grid {
     grid-template-columns: 1fr 1fr;
   }
 }
 
 @media (max-width: 640px) {
   .service-grid,
-  .demo-grid {
+  .demo-grid,
+  .learn-grid {
     grid-template-columns: 1fr;
   }
 
