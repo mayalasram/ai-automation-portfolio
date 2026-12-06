@@ -173,25 +173,14 @@ img {
 }
 
 .pixel-mark {
-  width: clamp(120px, 18vw, 168px);
-  aspect-ratio: 8 / 9;
-  display: grid;
-  grid-template-columns: repeat(8, 1fr);
-  grid-template-rows: repeat(9, 1fr);
-  gap: 2px;
+  width: clamp(240px, 38vw, 420px);
+  height: auto;
+  display: block;
   flex-shrink: 0;
   margin-bottom: 0.5rem;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
-
-.pixel-mark span {
-  background: transparent;
-}
-
-.pixel-mark .v1 { background: var(--violet-pale); }
-.pixel-mark .v2 { background: var(--violet); }
-.pixel-mark .v3 { background: var(--violet-mid); }
-.pixel-mark .v4 { background: var(--violet-deep); }
-.pixel-mark .ink { background: var(--ink); }
 
 .eyebrow {
   display: inline-flex;
