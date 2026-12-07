@@ -1,0 +1,16 @@
+{
+  "name": "AI Lead Qualification & CRM",
+  "status": "Demo Project — In Development",
+  "platform": "n8n",
+  "note": "Placeholder file. Replace with a real n8n workflow export after the demo is built and tested. No executable workflow is claimed here.",
+  "nodes_planned": [
+    "webhook_or_email_trigger",
+    "normalize_contact_fields",
+    "ai_structured_summary",
+    "rule_based_scoring",
+    "crm_or_sheets_draft",
+    "slack_or_email_alert",
+    "error_handler"
+  ],
+  "sample_data": "fictional_only"
+}
