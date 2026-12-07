@@ -1,0 +1,15 @@
+{
+  "name": "Invoice Tracking & Document Automation",
+  "status": "Demo Project — In Development",
+  "platform": "Make",
+  "note": "Placeholder file. Replace with a real Make scenario export after the demo is built and tested. No executable workflow is claimed here.",
+  "modules_planned": [
+    "intake_email_or_drive",
+    "ai_field_extraction",
+    "validation_rules",
+    "google_sheets_append",
+    "human_review_alert",
+    "error_handler"
+  ],
+  "sample_data": "fictional_only"
+}
