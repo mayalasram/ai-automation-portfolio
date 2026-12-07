@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invoice Automation — PDF Intake &amp; Duplicate Detection | Maja Lasram</title>
+  <meta name="description" content="Completed Make prototype: Drive PDF intake, iLovePDF text extract, simulated tracking fields, Sheets duplicate detection, and PROCESSED / DUPLICATE / REVIEW_REQUIRED routing.">
+  <meta name="theme-color" content="#EBE6F2">
+  <link rel="canonical" href="https://mayalasram.github.io/ai-automation-portfolio/projects/invoice-automation/">
+  <meta property="og:title" content="Invoice Automation — PDF Intake &amp; Duplicate Detection | Maja Lasram">
+  <meta property="og:description" content="Completed prototype tested with three scenarios. Make · Google Drive · iLovePDF · Google Sheets.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mayalasram.github.io/ai-automation-portfolio/projects/invoice-automation/">
+  <meta property="og:image" content="https://mayalasram.github.io/ai-automation-portfolio/projects/invoice-automation/screenshots/01-full-workflow.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Invoice Automation — PDF Intake &amp; Duplicate Detection">
+  <meta name="twitter:description" content="Completed prototype. Make · Drive · iLovePDF · Sheets. Simulated field values disclosed.">
+  <meta name="twitter:image" content="https://mayalasram.github.io/ai-automation-portfolio/projects/invoice-automation/screenshots/01-full-workflow.png">
+  <link rel="icon" href="../../waveform.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css?v=portfolio5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="../../">Maja Lasram</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <span class="menu-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </header>
+  <nav class="nav" id="primary-nav" aria-label="Primary">
+    <a href="../../">Home</a>
+    <a href="../../#services">Services</a>
+    <a href="../../#projects">Projects</a>
+    <a href="../../#process">Process</a>
+    <a href="../../#about">About</a>
+    <a href="../../#contact">Contact</a>
+    <a class="nav-cta" href="../../#contact">Discuss a Project</a>
+  </nav>
+
+  <main id="main">
+    <!-- 1. Hero -->
+    <section class="case-hero case-wrap" id="hero">
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Case study</p>
+      <p><span class="demo-status demo-status-complete">Completed prototype</span></p>
+      <h1>Invoice Automation — PDF Intake &amp; Duplicate Detection</h1>
+      <p class="lede">
+        A Make scenario that watches Google Drive for invoice PDFs, extracts text with iLovePDF,
+        prepares tracking fields, checks Sheets for duplicates, and routes each file to
+        PROCESSED, DUPLICATE, or REVIEW_REQUIRED — tested with three sample scenarios.
+      </p>
+      <div class="case-meta">
+        <span>Category: Business Automation</span>
+        <span>Platform: Make</span>
+        <span>Tested: 3 scenarios</span>
+      </div>
+      <ul class="tech-labels" aria-label="Technologies used">
+        <li>Make</li>
+        <li>Google Drive</li>
+        <li>iLovePDF</li>
+        <li>Make Tools</li>
+        <li>Google Sheets</li>
+      </ul>
+      <figure class="case-hero-figure">
+        <img
+          src="screenshots/01-full-workflow.png"
+          width="1400"
+          height="800"
+          alt="Make scenario showing Drive watch, download, iLovePDF extract, Tools modules, Sheets search, and Router with three branches"
+          decoding="async"
+        >
+        <figcaption>Full scenario: intake through Router branches</figcaption>
+      </figure>
+      <div class="case-actions">
+        <a class="btn btn-primary" href="https://github.com/mayalasram/ai-automation-portfolio/tree/main/projects/invoice-automation" target="_blank" rel="noopener noreferrer">GitHub project folder</a>
+        <a class="btn btn-ghost" href="https://github.com/mayalasram/ai-automation-portfolio/blob/main/projects/invoice-automation/README.md" target="_blank" rel="noopener noreferrer">README</a>
+        <a class="text-link" href="../../#projects">Back to projects</a>
+      </div>
+    </section>
+
+    <div class="case-wrap">
+      <nav class="case-toc" aria-label="Case study sections">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#hero">1. Hero</a></li>
+          <li><a href="#overview">2. Overview</a></li>
+          <li><a href="#problem">3. The Business Problem</a></li>
+          <li><a href="#solution">4. The Solution</a></li>
+          <li><a href="#workflow">5. Workflow Breakdown</a></li>
+          <li><a href="#scenarios">6. Automation Scenarios</a></li>
+          <li><a href="#results">7. Test Results</a></li>
+          <li><a href="#stack">8. Technology Stack</a></li>
+          <li><a href="#scope">9. Prototype Scope and Future Improvements</a></li>
+          <li><a href="#gallery">10. Project Gallery</a></li>
+          <li><a href="#skills">11. Skills Demonstrated</a></li>
+          <li><a href="#navigation">12. Navigation</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- 2. Overview -->
+    <section class="case-wrap case-part" id="overview">
+      <p class="case-label">02 · Overview</p>
+      <h2>Overview</h2>
+      <p>
+        This completed prototype automates the first mile of invoice tracking: detect a new PDF in
+        <code>AI_Invoice_Automation / 01_Incoming</code>, download it, extract PDF text, prepare
+        structured tracking values, search Google Sheets by duplicate key, and route the outcome.
+        Supporting folders <code>02_Processed</code>, <code>03_Review_Required</code>, and
+        <code>04_Test_Data</code> organize the Drive project. Status on this page:
+        <strong>Completed prototype</strong> — not a client engagement and not “in development.”
+      </p>
+      <p class="note-callout">
+        Field values written to Sheets use <strong>simulated Make Tools variables</strong>
+        (sheet column <code>ai_model</code> = <code>SIMULATED_EXTRACTION</code>).
+        iLovePDF extracts text; this build does not claim AI field extraction from the PDF.
+      </p>
+    </section>
+
+    <!-- 3. The Business Problem -->
+    <section class="section-alt">
+      <section class="case-part" id="problem">
+        <p class="case-label">03 · Problem</p>
+        <h2>The Business Problem</h2>
+        <p>
+          Invoice details often sit in PDFs on Drive. Teams open each file, retype supplier, invoice number,
+          dates, and amounts into a sheet, and notice duplicates or missing fields late — if at all.
+          The goal of this prototype is a reliable intake path with explicit statuses instead of silent spreadsheet drift.
+        </p>
+      </section>
+    </section>
+
+    <!-- 4. The Solution -->
+    <section class="case-wrap case-part" id="solution">
+      <p class="case-label">04 · Solution</p>
+      <h2>The Solution</h2>
+      <p>
+        A single Make scenario — <em>01 - Invoice Automation - PDF Intake &amp; Duplicate Detection</em> —
+        connects Drive, iLovePDF, Make Tools, and Google Sheets. Every run ends in one clear sheet status:
+        <strong>PROCESSED</strong> for a new acceptable invoice, <strong>DUPLICATE</strong> when the
+        duplicate key already exists, or <strong>REVIEW_REQUIRED</strong> when data is incomplete
+        (for example, a missing invoice number).
+      </p>
+    </section>
+
+    <!-- 5. Workflow Breakdown -->
+    <section class="section-alt">
+      <section class="case-part" id="workflow">
+        <p class="case-label">05 · Workflow</p>
+        <h2>Workflow Breakdown</h2>
+        <p>Six steps from intake to routing:</p>
+        <ol class="workflow-steps">
+          <li>
+            <span class="workflow-step-num">01</span>
+            <div>
+              <h3>Drive watch</h3>
+              <p>Google Drive watches <code>01_Incoming</code> for new files.</p>
+            </div>
+          </li>
+          <li>
+            <span class="workflow-step-num">02</span>
+            <div>
+              <h3>Download</h3>
+              <p>The new file is downloaded for processing.</p>
+            </div>
+          </li>
+          <li>
+            <span class="workflow-step-num">03</span>
+            <div>
+              <h3>iLovePDF extract</h3>
+              <p>PDF text is extracted from the downloaded invoice.</p>
+            </div>
+          </li>
+          <li>
+            <span class="workflow-step-num">04</span>
+            <div>
+              <h3>Make Tools simulated values</h3>
+              <p>Tools modules set predefined sample fields used for Sheets tracking (not AI-parsed fields).</p>
+            </div>
+          </li>
+          <li>
+            <span class="workflow-step-num">05</span>
+            <div>
+              <h3>Sheets search</h3>
+              <p>Google Sheets searches existing rows by duplicate key.</p>
+            </div>
+          </li>
+          <li>
+            <span class="workflow-step-num">06</span>
+            <div>
+              <h3>Router</h3>
+              <p>Filters send the bundle to PROCESSED, DUPLICATE, or REVIEW_REQUIRED handling.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </section>
+
+    <!-- 6. Automation Scenarios -->
+    <section class="case-wrap case-part" id="scenarios">
+      <p class="case-label">06 · Scenarios</p>
+      <h2>Automation Scenarios</h2>
+      <div class="scenario-grid">
+        <article class="scenario-card">
+          <p class="scenario-status">PROCESSED</p>
+          <h3>New invoice</h3>
+          <p>
+            No matching duplicate key. Router fallback <em>New Invoice</em> adds a Sheets row with status
+            <strong>PROCESSED</strong> (sample: <code>Invoice_A_New.pdf</code>).
+          </p>
+        </article>
+        <article class="scenario-card">
+          <p class="scenario-status">DUPLICATE</p>
+          <h3>Duplicate detection</h3>
+          <p>
+            Search finds an existing key. <em>Duplicate Found</em> updates the row and sets status
+            <strong>DUPLICATE</strong> (sample: <code>Invoice_B_DUPLICATE.pdf</code>).
+          </p>
+        </article>
+        <article class="scenario-card">
+          <p class="scenario-status">REVIEW_REQUIRED</p>
+          <h3>Manual review</h3>
+          <p>
+            Incomplete data (missing invoice number) takes the review branch: new row with
+            <strong>REVIEW_REQUIRED</strong> and reason <em>Missing invoice number</em>
+            (sample: <code>Invoice_C_Missing_Number.pdf</code>).
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Test Results -->
+    <section class="section-alt">
+      <section class="case-part" id="results">
+        <p class="case-label">07 · Results</p>
+        <h2>Test Results</h2>
+        <p>Three scenarios were run against sample PDFs. Evidence below — no invented client metrics.</p>
+        <div class="result-blocks">
+          <figure class="shot-card">
+            <img src="screenshots/02-new-invoice-workflow.png" alt="Make run for the new invoice path with modules completed" loading="lazy" decoding="async">
+            <figcaption>New invoice workflow run</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="screenshots/03-new-invoice-result.png" alt="Google Sheets Invoice_Tracking_Database row with status PROCESSED" loading="lazy" decoding="async">
+            <figcaption>Sheets result: PROCESSED</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="screenshots/04-duplicate-detection-workflow.png" alt="Make duplicate detection path after Sheets search" loading="lazy" decoding="async">
+            <figcaption>Duplicate detection workflow</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="screenshots/05-duplicate-result.png" alt="Google Sheets row with status DUPLICATE selected" loading="lazy" decoding="async">
+            <figcaption>Sheets result: DUPLICATE</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="screenshots/06-review-required-workflow.png" alt="Make scenario showing the Review Required router branch" loading="lazy" decoding="async">
+            <figcaption>Review Required workflow branch</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="screenshots/07-review-required-result.png" alt="Google Sheets rows including REVIEW_REQUIRED with Missing invoice number" loading="lazy" decoding="async">
+            <figcaption>Sheets result: REVIEW_REQUIRED</figcaption>
+          </figure>
+        </div>
+      </section>
+    </section>
+
+    <!-- 8. Technology Stack -->
+    <section class="case-wrap case-part" id="stack">
+      <p class="case-label">08 · Stack</p>
+      <h2>Technology Stack</h2>
+      <ul>
+        <li><strong>Make</strong> — scenario, Tools, Router, filters</li>
+        <li><strong>Google Drive</strong> — watch / download; folders under <code>AI_Invoice_Automation</code></li>
+        <li><strong>iLovePDF</strong> — Extract PDF Text</li>
+        <li><strong>Make Tools</strong> — variables and encoding; simulated tracking values</li>
+        <li><strong>Google Sheets</strong> — Search Rows, Add a Row, Update a Row (<code>Invoice_Tracking_Database</code>)</li>
+      </ul>
+    </section>
+
+    <!-- 9. Prototype Scope and Future Improvements -->
+    <section class="section-alt">
+      <section class="case-part" id="scope">
+        <p class="case-label">09 · Scope</p>
+        <h2>Prototype Scope and Future Improvements</h2>
+        <p class="note-callout">
+          <strong>Simulated extraction disclosure:</strong> Sheets values are predefined samples set via
+          Make Tools, not AI-parsed invoice fields. iLovePDF provides text extraction only.
+          The <code>ai_model</code> column records <code>SIMULATED_EXTRACTION</code>.
+        </p>
+        <p>
+          Drive includes <code>02_Processed</code> and <code>03_Review_Required</code> folders for staging.
+          Test evidence documented here covers Make routing and Sheets statuses.
+          <strong>Automatic file moves into those folders are not claimed</strong> without separate proof.
+        </p>
+        <ul>
+          <li>Next: validated extraction (rules and/or bounded AI schema) with deterministic checks kept.</li>
+          <li>Next: reliably tested Drive file moves + review notifications.</li>
+          <li>Next: export Make blueprint JSON into the GitHub project folder.</li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- 10. Project Gallery -->
+    <section class="case-wrap case-part" id="gallery">
+      <p class="case-label">10 · Gallery</p>
+      <h2>Project Gallery</h2>
+      <div class="gallery-grid">
+        <figure class="shot-card">
+          <img src="screenshots/01-full-workflow.png" alt="Full Make workflow from Drive watch through Router with three Google Sheets branches" loading="lazy" decoding="async">
+          <figcaption>01 — Full workflow</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="screenshots/02-new-invoice-workflow.png" alt="Make modules completed for the new invoice test run" loading="lazy" decoding="async">
+          <figcaption>02 — New invoice workflow</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="screenshots/03-new-invoice-result.png" alt="Invoice_Tracking_Database showing PROCESSED status for a new invoice" loading="lazy" decoding="async">
+          <figcaption>03 — New invoice result (PROCESSED)</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="screenshots/04-duplicate-detection-workflow.png" alt="Make scenario after duplicate detection path executed" loading="lazy" decoding="async">
+          <figcaption>04 — Duplicate detection workflow</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="screenshots/05-duplicate-result.png" alt="Invoice_Tracking_Database showing DUPLICATE status" loading="lazy" decoding="async">
+          <figcaption>05 — Duplicate result (DUPLICATE)</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="screenshots/06-review-required-workflow.png" alt="Full scenario view highlighting the Review Required router branch" loading="lazy" decoding="async">
+          <figcaption>06 — Review Required workflow</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="screenshots/07-review-required-result.png" alt="Sheets with REVIEW_REQUIRED status and Missing invoice number reason" loading="lazy" decoding="async">
+          <figcaption>07 — Review Required result</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="screenshots/08-drive-folder-structure.png" alt="Google Drive sidebar showing AI_Invoice_Automation folders Incoming, Processed, Review Required, and Test Data" loading="lazy" decoding="async">
+          <figcaption>08 — Drive folder structure</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 11. Skills Demonstrated -->
+    <section class="section-alt">
+      <section class="case-part" id="skills">
+        <p class="case-label">11 · Skills</p>
+        <h2>Skills Demonstrated</h2>
+        <ul>
+          <li>Make scenario design with Router and filters</li>
+          <li>Google Drive intake and project folder staging</li>
+          <li>PDF text extraction via iLovePDF in an automation</li>
+          <li>Google Sheets search, add, and update for tracking</li>
+          <li>Duplicate-key detection and status-driven routing</li>
+          <li>Human-review path for incomplete invoices</li>
+          <li>Clear prototype documentation without overstated AI claims</li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- 12. Navigation -->
+    <section class="case-wrap case-part" id="navigation">
+      <p class="case-label">12 · Navigation</p>
+      <h2>Navigation</h2>
+      <p>Continue exploring the portfolio or open the GitHub project folder and README.</p>
+      <div class="case-actions">
+        <a class="btn btn-primary" href="../../#projects">Back to portfolio projects</a>
+        <a class="btn btn-ghost" href="https://github.com/mayalasram/ai-automation-portfolio/tree/main/projects/invoice-automation" target="_blank" rel="noopener noreferrer">GitHub project folder</a>
+        <a class="text-link" href="https://github.com/mayalasram/ai-automation-portfolio/blob/main/projects/invoice-automation/README.md" target="_blank" rel="noopener noreferrer">README</a>
+        <a class="text-link" href="../lead-qualification/">Lead qualification case study</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Maja Lasram · AI Automation</p>
+    <p class="footer-aside"><a href="../../">Back to home</a></p>
+  </footer>
+  <script src="../../script.js?v=portfolio5" defer></script>
+</body>
+</html>

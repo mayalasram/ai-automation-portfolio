@@ -15,11 +15,11 @@ Static HTML, CSS, and a small script. No build step.
 ## Structure
 
 - `index.html` — homepage
-- `projects/invoice-tracking/` — Invoice Tracking & Document Automation case study
-- `projects/lead-qualification/` — AI Lead Qualification & CRM case study
-- `demos/` — GitHub folders for demo projects (in development)
+- `projects/invoice-automation/` — Completed prototype: Invoice Automation (README, screenshots, case study)
+- `projects/lead-qualification/` — AI Lead Qualification & CRM case study (demo — in development)
+- `demos/` — Additional demo project notes (in development)
 - `sitemap.xml`, `robots.txt` — SEO helpers
 
 ## Honesty
 
-Featured projects are labeled **Demo Project — In Development** until built and tested. No invented clients, testimonials, certifications, or metrics.
+Completed prototypes are labeled **Completed prototype** with tested evidence and disclosed limits (for example, simulated Make Tools field values). Unfinished work stays **Demo Project — In Development**. No invented clients, testimonials, certifications, or metrics.
