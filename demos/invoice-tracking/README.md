@@ -1,20 +1,9 @@
-# Invoice Tracking & Document Automation
+# Invoice Tracking (superseded)
 
-**Status:** Demo Project — In Development
+This demo folder was an early placeholder. The completed prototype now lives here:
 
-Make-based demo for invoice/document intake, AI field extraction, validation, Google Sheets logging, and human review.
+- Case study: [/projects/invoice-automation/](../../projects/invoice-automation/)
+- GitHub: [projects/invoice-automation](https://github.com/mayalasram/ai-automation-portfolio/tree/main/projects/invoice-automation)
+- Live: https://mayalasram.github.io/ai-automation-portfolio/projects/invoice-automation/
 
-## Links
-
-- Case study page: [/projects/invoice-tracking/](../../projects/invoice-tracking/)
-- Live site: https://mayalasram.github.io/ai-automation-portfolio/projects/invoice-tracking/
-
-## Contents (planned)
-
-- `workflow.placeholder.json` — placeholder until a real Make export exists
-- Sample (fictional) invoice fixtures — not added yet
-- Notes on validation rules and review queue — in progress
-
-## Honesty note
-
-No measured client results. Example payloads on the case study page use fictional data only.
+**Status:** Completed prototype (see the project README for simulated Make Tools disclosure and test evidence).

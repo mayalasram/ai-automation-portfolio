@@ -651,6 +651,33 @@ body.menu-open .menu-toggle-bars span:nth-child(3) {
   background: var(--paper);
 }
 
+.demo-status-complete {
+  color: var(--violet-deep);
+  border-color: var(--violet);
+  background: var(--violet-pale);
+}
+
+.demo-category {
+  margin: 0.35rem 0 0;
+  font-family: var(--font-nav);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--violet-mid);
+}
+
+.demo-shot {
+  width: 100%;
+  margin: 0.35rem 0 1rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.demo-with-shot .demo-stack {
+  margin-bottom: 0.75rem;
+}
+
 .faq-list {
   margin-top: 1.75rem;
   display: grid;
@@ -893,6 +920,145 @@ body.menu-open .menu-toggle-bars span:nth-child(3) {
   font-size: 0.95rem;
 }
 
+.tech-labels {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.5rem;
+}
+
+.tech-labels li {
+  font-family: var(--font-nav);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--violet-deep);
+}
+
+.case-hero-figure {
+  margin: 0 0 0.5rem;
+  border: 1px solid var(--line);
+  background: var(--band);
+}
+
+.case-hero-figure img {
+  width: 100%;
+  height: auto;
+}
+
+.case-hero-figure figcaption,
+.shot-card figcaption {
+  padding: 0.65rem 0.85rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line-soft);
+}
+
+.workflow-steps {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  display: grid;
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.workflow-steps li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  align-items: start;
+  padding: 1.1rem 1.2rem;
+  background: var(--band);
+  margin: 0;
+}
+
+.workflow-steps h3 {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+  color: var(--ink);
+}
+
+.workflow-step-num {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--violet-deep);
+  line-height: 1;
+  min-width: 2rem;
+}
+
+.scenario-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 1.25rem;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.scenario-card {
+  padding: 1.2rem 1.15rem 1.35rem;
+  background: var(--band);
+}
+
+.scenario-card h3 {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0.55rem 0 0.65rem;
+}
+
+.scenario-status {
+  display: inline-block;
+  font-family: var(--font-nav);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--violet-deep);
+  border: 1px solid var(--line);
+  padding: 0.3rem 0.5rem;
+  background: var(--violet-pale);
+}
+
+.result-blocks,
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.shot-card {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: var(--band);
+}
+
+.shot-card img {
+  width: 100%;
+  height: auto;
+}
+
+.case-part code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  color: var(--violet-deep);
+}
+
 @media (max-width: 960px) {
   .site-header {
     z-index: 70;
@@ -945,13 +1111,20 @@ body.menu-open .menu-toggle-bars span:nth-child(3) {
   .case-toc ol {
     columns: 1;
   }
+
+  .scenario-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 640px) {
   .service-grid,
   .demo-grid,
   .principles-grid,
-  .example-grid {
+  .example-grid,
+  .scenario-grid,
+  .result-blocks,
+  .gallery-grid {
     grid-template-columns: 1fr;
   }
 
