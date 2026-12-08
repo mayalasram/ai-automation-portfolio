@@ -1,25 +1,49 @@
 # Maja Lasram — AI Automation Portfolio
 
-Professional static site for AI automation and workflow solutions (Make, n8n, APIs, Google Workspace, CRM integrations).
+Bilingual static site for an AI Automation & Workflow Specialist. English is the default. French is in `fr/`.
 
-## Live URL
+Live site (production, `main` branch): https://mayalasram.github.io/ai-automation-portfolio/
 
-https://mayalasram.github.io/ai-automation-portfolio/
-
-Base path for GitHub Pages: `/ai-automation-portfolio/` (relative asset links are used so local previews and Pages both work).
+This repository is separate from the artistic site at https://mayalasram.github.io/.
 
 ## Stack
 
-Static HTML, CSS, and a small script. No build step.
+HTML, CSS, and one small script. No build step, no framework, and no backend.
 
 ## Structure
 
-- `index.html` — homepage
-- `projects/invoice-automation/` — Completed prototype: Invoice Automation (README, screenshots, case study)
-- `projects/lead-qualification/` — AI Lead Qualification & CRM case study (demo — in development)
-- `demos/` — Additional demo project notes (in development)
-- `sitemap.xml`, `robots.txt` — SEO helpers
+- `index.html` — English homepage
+- `fr/index.html` — French homepage
+- `projects/invoice-automation/` — completed Make prototype, README, and screenshots
+- `fr/projects/invoice-automation/` — French case study (screenshots stay in the English folder)
+- `projects/lead-qualification/` — n8n demo in development
+- `fr/projects/lead-qualification/` — French case study
+- `projects/invoice-tracking/` — redirect to the completed invoice prototype
+- `demos/` — notes and placeholders, not offered as working downloads
+- `styles.css`, `script.js`, `waveform.png` — shared by both languages
+- `sitemap.xml`, `robots.txt`
+- `MAINTENANCE.md` — what to edit for common updates
+- `PROJECT_TEMPLATE.md` — case study outline
+- `LEARNING_ROADMAP.md` — study plan, not linked in the site navigation
+
+## Preview
+
+From the repository root:
+
+```bash
+python3 -m http.server 8080
+```
+
+English: http://localhost:8080/
+
+French: http://localhost:8080/fr/
+
+GitHub Pages serves the `main` branch. A development branch is not the live site until it is merged.
 
 ## Honesty
 
-Completed prototypes are labeled **Completed prototype** with tested evidence and disclosed limits (for example, simulated Make Tools field values). Unfinished work stays **Demo Project — In Development**. No invented clients, testimonials, certifications, or metrics.
+The invoice workflow is a completed prototype. Structured sheet fields in that prototype are simulated with Make Tools (`SIMULATED_EXTRACTION`). iLovePDF extracts text; the prototype does not demonstrate AI extraction of invoice fields. Automatic file moves and client savings are not claimed.
+
+The lead qualification page is a demo in development. Its diagram is a proposal. The placeholder JSON is not a downloadable workflow.
+
+No invented clients, certifications, or metrics. Make Academy badges are added only when the name and a verification link exist.
