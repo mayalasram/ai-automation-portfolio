@@ -28,7 +28,7 @@ Do not publish a French sentence that claims something the English page does not
 
 **Add a project.** Follow `PROJECT_TEMPLATE.md`. Add a card in the `#projects` section of both homepages. Put screenshots in the English project folder and point the French page at those same files. Add both URLs to `sitemap.xml`.
 
-**Add a certification.** In both homepages, copy an `<li>` inside `#certifications` `.cert-list` only after the official name and a verification URL exist. Make Academy badges stay off the site until those details are confirmed. Achievements and technical certifications stay in their own lists.
+**Add a certification.** Replace the “To be added: Make Academy badge name and verification link.” line in `#certifications` on both homepages with the official name and verification URL. Copy an `<li>` into `.cert-list` for each extra badge. Achievements and technical certifications stay in their own lists.
 
 **Change a skill status.** In `#skills`, change the visible label and the class together:
 
@@ -43,7 +43,11 @@ Planned skills stay labeled as planned. Update `LEARNING_ROADMAP.md` when the st
 
 **Update contact details.** The address is `lasram.maja@gmail.com` in both homepages, both case studies, and this guide. Do not add a phone number.
 
-**Add a freelance profile.** When a real Upwork, LinkedIn, Malt, or ComeUp URL exists, add the link inside `#contact` on both homepages, next to the email. Do not publish a placeholder URL.
+**Add a freelance profile.** Replace the “To be added: Upwork, LinkedIn, Malt, or ComeUp profile URL.” line in `#contact` on both homepages with a real link. One profile, one link.
+
+**Add the n8n export.** Replace “To be added: tested n8n workflow export.” on both lead case studies with a link to the tested file. Until that file exists, do not add a download button.
+
+**Add the Make blueprint.** Replace “To be added: Make blueprint file.” on both invoice case studies with a link to the exported blueprint in `projects/invoice-automation/`.
 
 **Edit French or English wording.** Change that language’s HTML file. Then read the other language and update any fact that changed.
 

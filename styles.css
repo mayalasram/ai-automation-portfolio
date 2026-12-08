@@ -1026,6 +1026,15 @@ body.menu-open .menu-toggle-bars span:nth-child(3) {
   font-weight: 500;
 }
 
+/* Short stand-in line. Replace the whole paragraph when the real detail exists. */
+.text-placeholder {
+  margin-top: 0.85rem;
+  max-width: 40rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
 .site-footer {
   display: flex;
   flex-wrap: wrap;
