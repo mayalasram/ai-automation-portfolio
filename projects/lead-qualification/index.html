@@ -7,11 +7,17 @@
   <meta name="description" content="Demo case study: n8n-based AI lead qualification and CRM notes — architecture, scoring, human review, and honest in-development status.">
   <meta name="theme-color" content="#EBE6F2">
   <link rel="canonical" href="https://mayalasram.github.io/ai-automation-portfolio/projects/lead-qualification/">
+  <link rel="alternate" hreflang="en" href="https://mayalasram.github.io/ai-automation-portfolio/projects/lead-qualification/">
+  <link rel="alternate" hreflang="fr" href="https://mayalasram.github.io/ai-automation-portfolio/fr/projects/lead-qualification/">
+  <link rel="alternate" hreflang="x-default" href="https://mayalasram.github.io/ai-automation-portfolio/projects/lead-qualification/">
   <meta property="og:title" content="AI Lead Qualification &amp; CRM | Maja Lasram">
-  <meta property="og:description" content="Demo Project — In Development. n8n lead intake, AI qualification, CRM notes, and alert routing.">
+  <meta property="og:description" content="Demo project in development. Proposed n8n lead intake, AI qualification, CRM notes, and alert routing. Not a completed workflow.">
   <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fr_FR">
   <meta property="og:url" content="https://mayalasram.github.io/ai-automation-portfolio/projects/lead-qualification/">
   <meta property="og:image" content="https://mayalasram.github.io/ai-automation-portfolio/waveform.png">
+  <meta property="og:image:alt" content="Pixel waveform mark for Maja Lasram">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AI Lead Qualification &amp; CRM">
   <meta name="twitter:description" content="Demo Project — In Development. n8n · AI qualification · CRM alerts.">
@@ -20,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=portfolio5">
+  <link rel="stylesheet" href="../../styles.css?v=portfolio7">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,24 +35,32 @@
 
   <header class="site-header">
     <a class="brand" href="../../">Maja Lasram</a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
-      <span class="menu-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-    </button>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="../../">Home</a>
+      <a href="../../#services">Services</a>
+      <a href="../../#projects">Projects</a>
+      <a href="../../#skills">Skills</a>
+      <a href="../../#process">Process</a>
+      <a href="../../#about">About</a>
+      <a href="../../#contact">Contact</a>
+      <a class="nav-cta" href="../../#contact">Discuss a Project</a>
+    </nav>
+    <div class="header-end">
+      <nav class="lang-switch" aria-label="Language">
+        <a href="./" hreflang="en" lang="en" aria-current="page">EN</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../fr/projects/lead-qualification/" hreflang="fr" lang="fr">FR</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
+        <span class="menu-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
   </header>
-  <nav class="nav" id="primary-nav" aria-label="Primary">
-    <a href="../../">Home</a>
-    <a href="../../#services">Services</a>
-    <a href="../../#projects">Projects</a>
-    <a href="../../#process">Process</a>
-    <a href="../../#about">About</a>
-    <a href="../../#contact">Contact</a>
-    <a class="nav-cta" href="../../#contact">Discuss a Project</a>
-  </nav>
 
   <main id="main">
     <section class="case-hero case-wrap">
       <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Case study</p>
-      <p><span class="demo-status">Demo Project — In Development</span></p>
+      <p id="status"><span class="demo-status">Demo Project — In Development</span></p>
       <h1>AI Lead Qualification &amp; CRM</h1>
       <p class="lede">
         An n8n demo for inbound lead intake: structure the inquiry, draft a qualification summary,
@@ -59,28 +73,33 @@
       </div>
       <div class="case-actions">
         <a class="btn btn-primary" href="https://github.com/mayalasram/ai-automation-portfolio/tree/main/demos/lead-qualification" target="_blank" rel="noopener noreferrer">GitHub project folder</a>
-        <a class="btn btn-ghost" href="../../demos/lead-qualification/workflow.placeholder.json" download>Workflow JSON (placeholder)</a>
         <a class="text-link" href="../../#projects">Back to projects</a>
       </div>
+      <p class="text-placeholder">To be added: tested n8n workflow export.</p>
     </section>
 
     <div class="case-wrap">
       <nav class="case-toc" aria-label="Case study sections">
         <h2>On this page</h2>
         <ol>
-          <li><a href="#overview">1. Project Overview</a></li>
-          <li><a href="#problem">2. Business Problem</a></li>
-          <li><a href="#manual">3. Existing Manual Process</a></li>
-          <li><a href="#objectives">4. Automation Objectives</a></li>
-          <li><a href="#solution">5. Proposed Solution</a></li>
-          <li><a href="#architecture">6. Workflow Architecture Diagram</a></li>
-          <li><a href="#tools">7. Tools and Technologies</a></li>
-          <li><a href="#ai">8. AI Integration</a></li>
-          <li><a href="#validation">9. Validation and Error Handling</a></li>
-          <li><a href="#review">10. Human Review and Approval</a></li>
-          <li><a href="#tests">11. Test Scenarios</a></li>
-          <li><a href="#results">12. Results and Observations</a></li>
-          <li><a href="#limitations">13. Limitations and Future Improvements</a></li>
+          <li><a href="#overview">1. Project overview</a></li>
+          <li><a href="#status">2. Project status</a></li>
+          <li><a href="#problem">3. Business problem</a></li>
+          <li><a href="#solution">4. Proposed solution</a></li>
+          <li><a href="#architecture">5. Proposed workflow architecture</a></li>
+          <li><a href="#tools">6. Technologies</a></li>
+          <li><a href="#ai">7. Proposed implementation</a></li>
+          <li><a href="#tests">8. Test scenarios</a></li>
+          <li><a href="#results">9. Results</a></li>
+          <li><a href="#screenshots">10. Screenshots</a></li>
+          <li><a href="#limitations">11. Limitations</a></li>
+          <li><a href="#improvements">12. Future improvements</a></li>
+          <li><a href="#repository">13. GitHub repository</a></li>
+          <li><a href="#contact-cta">14. Contact</a></li>
+          <li><a href="#manual">Manual process</a></li>
+          <li><a href="#objectives">Objectives</a></li>
+          <li><a href="#validation">Validation</a></li>
+          <li><a href="#review">Human review</a></li>
         </ol>
       </nav>
     </div>
@@ -172,7 +191,8 @@ Timeline: this quarter</pre>
     <section class="section-alt">
       <section class="case-part" id="architecture">
         <p class="case-label">06</p>
-        <h2>Workflow Architecture Diagram</h2>
+        <h2>Proposed workflow architecture</h2>
+        <p class="note-callout">This diagram is a design for a demo still in development. It is not a completed or tested workflow.</p>
         <div class="arch-diagram" role="img" aria-label="Flow from lead intake through AI summary, scoring, CRM draft, and human alert">
           <svg viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <rect x="10" y="70" width="140" height="70" fill="#faf8fc" stroke="#4a3f66"/>
@@ -279,18 +299,50 @@ Timeline: this quarter</pre>
       </section>
     </section>
 
-    <section class="case-wrap case-part" id="limitations">
-      <p class="case-label">13</p>
-      <h2>Limitations and Future Improvements</h2>
-      <ul>
-        <li>CRM connector choice is project-dependent; first demo may log to Sheets.</li>
-        <li>Scoring rules need real sample leads before thresholds are trustworthy.</li>
-        <li>Multilingual inquiries need explicit prompt and review design.</li>
-        <li>Next: finish n8n workflow, commit exportable JSON, add fixture leads, and document scoring rules in the GitHub folder.</li>
-      </ul>
+    <section class="case-wrap case-part" id="screenshots">
+      <p class="case-label">10</p>
+      <h2>Screenshots</h2>
+      <p>No workflow screenshots yet. They will be added when a tested n8n scenario exists.</p>
+    </section>
+
+    <section class="section-alt">
+      <section class="case-part" id="limitations">
+        <p class="case-label">11</p>
+        <h2>Limitations</h2>
+        <ul>
+          <li>The workflow is not built or tested. Nothing on this page is a measured client result.</li>
+          <li>CRM connector choice is project-dependent; a first demo may log to Sheets.</li>
+          <li>Scoring rules need real sample leads before thresholds are trustworthy.</li>
+          <li>Multilingual inquiries need an explicit prompt and review design.</li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="case-wrap case-part" id="improvements">
+      <p class="case-label">12</p>
+      <h2>Future improvements</h2>
+      <p>Finish the n8n workflow, commit an exportable JSON file, add fictional fixture leads, and document the scoring rules in the GitHub folder.</p>
+    </section>
+
+    <section class="section-alt">
+      <section class="case-part" id="repository">
+        <p class="case-label">13</p>
+        <h2>GitHub repository</h2>
+        <p>Notes for this demo live in <code>demos/lead-qualification/</code>. The JSON file there is a placeholder, not a workflow export.</p>
+        <div class="case-actions">
+          <a class="btn btn-ghost" href="https://github.com/mayalasram/ai-automation-portfolio/tree/main/demos/lead-qualification" target="_blank" rel="noopener noreferrer">GitHub project folder</a>
+          <a class="text-link" href="../invoice-automation/">Invoice automation case study</a>
+        </div>
+      </section>
+    </section>
+
+    <section class="case-wrap case-part" id="contact-cta">
+      <p class="case-label">14</p>
+      <h2>Discuss a similar workflow</h2>
+      <p>If lead qualification or CRM notes are the problem, email a short description of how inquiries arrive today.</p>
       <div class="case-actions">
-        <a class="btn btn-primary" href="../../#contact">Discuss a Project</a>
-        <a class="btn btn-ghost" href="../invoice-tracking/">Other case study</a>
+        <a class="btn btn-primary" href="mailto:lasram.maja@gmail.com?subject=Project%20inquiry%20%E2%80%94%20lead%20qualification">Discuss a Project</a>
+        <a class="btn btn-ghost" href="../../#projects">Back to portfolio projects</a>
       </div>
     </section>
   </main>
@@ -299,6 +351,6 @@ Timeline: this quarter</pre>
     <p>© <span id="year"></span> Maja Lasram · AI Automation</p>
     <p class="footer-aside"><a href="../../">Back to home</a></p>
   </footer>
-  <script src="../../script.js?v=portfolio5" defer></script>
+  <script src="../../script.js?v=portfolio7" defer></script>
 </body>
 </html>

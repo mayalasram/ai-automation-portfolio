@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qualification de prospects par IA et CRM | Maja Lasram</title>
+  <meta name="description" content="Étude de cas en cours de développement : qualification de prospects avec n8n, notes CRM, score et revue humaine. Architecture proposée, pas un workflow terminé.">
+  <meta name="theme-color" content="#EBE6F2">
+  <link rel="canonical" href="https://mayalasram.github.io/ai-automation-portfolio/fr/projects/lead-qualification/">
+  <link rel="alternate" hreflang="en" href="https://mayalasram.github.io/ai-automation-portfolio/projects/lead-qualification/">
+  <link rel="alternate" hreflang="fr" href="https://mayalasram.github.io/ai-automation-portfolio/fr/projects/lead-qualification/">
+  <link rel="alternate" hreflang="x-default" href="https://mayalasram.github.io/ai-automation-portfolio/projects/lead-qualification/">
+  <meta property="og:title" content="Qualification de prospects par IA et CRM | Maja Lasram">
+  <meta property="og:description" content="Projet démo en cours de développement. Architecture n8n proposée pour la qualification, les notes CRM et les alertes. Pas un workflow terminé.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://mayalasram.github.io/ai-automation-portfolio/fr/projects/lead-qualification/">
+  <meta property="og:image" content="https://mayalasram.github.io/ai-automation-portfolio/waveform.png">
+  <meta property="og:image:alt" content="Forme d'onde pixelisée, signe de Maja Lasram">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Qualification de prospects par IA et CRM">
+  <meta name="twitter:description" content="Projet démo en cours de développement. n8n · qualification IA · alertes CRM.">
+  <meta name="twitter:image" content="https://mayalasram.github.io/ai-automation-portfolio/waveform.png">
+  <link rel="icon" href="../../../waveform.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../styles.css?v=portfolio7">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="../../">Maja Lasram</a>
+    <nav class="nav" id="primary-nav" aria-label="Navigation principale">
+      <a href="../../">Accueil</a>
+      <a href="../../#services">Services</a>
+      <a href="../../#projects">Projets</a>
+      <a href="../../#skills">Compétences</a>
+      <a href="../../#process">Méthode</a>
+      <a href="../../#about">À propos</a>
+      <a href="../../#contact">Contact</a>
+      <a class="nav-cta" href="../../#contact">Discuter d'un projet</a>
+    </nav>
+    <div class="header-end">
+      <nav class="lang-switch" aria-label="Langue">
+        <a href="../../../projects/lead-qualification/" hreflang="en" lang="en">EN</a>
+        <span aria-hidden="true">/</span>
+        <a href="./" hreflang="fr" lang="fr" aria-current="page">FR</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Ouvrir le menu" data-label-open="Ouvrir le menu" data-label-close="Fermer le menu">
+        <span class="menu-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero case-wrap">
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Étude de cas</p>
+      <p id="status"><span class="demo-status">Projet démo — en cours de développement</span></p>
+      <h1>Qualification de prospects par IA et CRM</h1>
+      <p class="lede">
+        Une démo n8n pour les demandes entrantes : structurer la demande, rédiger une synthèse de qualification,
+        noter l'adéquation avec des règles claires, préparer des notes prêtes pour le CRM et alerter le bon canal lorsqu'un prospect demande une attention.
+      </p>
+      <div class="case-meta">
+        <span>Platform: n8n</span>
+        <span>Focus : systèmes de prospects et CRM</span>
+        <span>Données : exemples fictifs uniquement</span>
+      </div>
+      <div class="case-actions">
+        <a class="btn btn-primary" href="https://github.com/mayalasram/ai-automation-portfolio/tree/main/demos/lead-qualification" target="_blank" rel="noopener noreferrer">Dossier GitHub du projet</a>
+        <a class="text-link" href="../../#projects">Retour aux projets</a>
+      </div>
+      <p class="text-placeholder">À compléter : export n8n testé.</p>
+    </section>
+
+    <div class="case-wrap">
+      <nav class="case-toc" aria-label="Sections de l'étude de cas">
+        <h2>Sur cette page</h2>
+        <ol>
+          <li><a href="#overview">1. Présentation</a></li>
+          <li><a href="#status">2. Statut du projet</a></li>
+          <li><a href="#problem">3. Problème métier</a></li>
+          <li><a href="#solution">4. Solution proposée</a></li>
+          <li><a href="#architecture">5. Architecture proposée</a></li>
+          <li><a href="#tools">6. Technologies</a></li>
+          <li><a href="#ai">7. Mise en œuvre proposée</a></li>
+          <li><a href="#tests">8. Scénarios de test</a></li>
+          <li><a href="#results">9. Résultats</a></li>
+          <li><a href="#screenshots">10. Captures d'écran</a></li>
+          <li><a href="#limitations">11. Limites</a></li>
+          <li><a href="#improvements">12. Améliorations futures</a></li>
+          <li><a href="#repository">13. Dépôt GitHub</a></li>
+          <li><a href="#contact-cta">14. Contact</a></li>
+          <li><a href="#manual">Processus manuel</a></li>
+          <li><a href="#objectives">Objectifs</a></li>
+          <li><a href="#validation">Validation</a></li>
+          <li><a href="#review">Revue humaine</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <section class="case-wrap case-part" id="overview">
+      <p class="case-label">01</p>
+      <h2>Présentation du projet</h2>
+      <p>
+        Les demandes entrantes arrivent souvent sous forme de messages ou d'e-mails non structurés. Cette démo montre comment n8n peut normaliser
+        cette entrée, utiliser l'IA pour rédiger une note de qualification structurée, appliquer des règles de score transparentes et orienter
+        les prospects prioritaires ou incomplets vers une personne, sans inventer de résultats CRM.
+      </p>
+      <p class="note-callout">Indiqué comme projet démo en cours de développement. Aucun taux de conversion ni résultat client n'est revendiqué.</p>
+    </section>
+
+    <section class="section-alt">
+      <section class="case-part" id="problem">
+        <p class="case-label">02</p>
+        <h2>Problème métier</h2>
+        <p>
+          Les équipes commerciales et opérationnelles perdent du temps à lire chaque message de la même façon. Les prospects prioritaires attendent
+          derrière des demandes incomplètes ; les notes CRM restent inégales ; les relances dépendent de la dernière personne qui a ouvert la boîte mail.
+        </p>
+      </section>
+    </section>
+
+    <section class="case-wrap case-part" id="manual">
+      <p class="case-label">03</p>
+      <h2>Processus manuel actuel</h2>
+      <ol>
+        <li>Le prospect envoie un formulaire ou un e-mail.</li>
+        <li>Quelqu'un lit le message et décide s'il mérite une réponse.</li>
+        <li>Les notes sont saisies en texte libre dans un CRM ou un tableur.</li>
+        <li>Les rappels de relance sont posés à la main — ou oubliés.</li>
+        <li>Le routage dépend de la mémoire (« celui-ci va aux ventes », « celui-là est du support »).</li>
+      </ol>
+    </section>
+
+    <section class="section-alt">
+      <section class="case-part" id="objectives">
+        <p class="case-label">04</p>
+        <h2>Objectifs d'automatisation</h2>
+        <ul>
+          <li>Capturer les demandes depuis un webhook de formulaire ou une boîte partagée.</li>
+          <li>Produire des notes CRM structurées à partir d'un texte libre désordonné.</li>
+          <li>Noter l'adéquation avec des règles explicites et modifiables, pas seulement un score opaque.</li>
+          <li>Prévenir par Slack ou e-mail lorsqu'un prospect demande une revue humaine.</li>
+          <li>Garder une personne dans la boucle avant toute séquence de prise de contact.</li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="case-wrap case-part" id="solution">
+      <p class="case-label">05</p>
+      <h2>Solution proposée</h2>
+      <p>
+        Un workflow n8n reçoit la demande, nettoie les champs de contact requis, demande à un modèle d'IA une synthèse
+        structurée et des étiquettes, applique un score fondé sur des règles, rédige une note CRM en brouillon et alerte l'équipe.
+        Aucune prise de contact automatique n'est envoyée tant qu'une personne n'a pas validé.
+      </p>
+      <div class="example-grid">
+        <div class="example-block">
+          <p class="case-label">Exemple d'entrée (fictif)</p>
+          <pre>Name: Amira Ben Youssef
+Email: amira.demo@example.com
+Company: Cedar Ops Studio
+Message: Nous recevons plus de 40 demandes
+de devis par semaine par e-mail. Nous voulons
+les qualifier et les enregistrer avant le suivi
+commercial.
+Budget: en exploration
+Horizon: ce trimestre</pre>
+        </div>
+        <div class="example-block">
+          <p class="case-label">Exemple de sortie (fictif)</p>
+          <pre>{
+  "contact": "Amira Ben Youssef",
+  "company": "Cedar Ops Studio",
+  "intent": "lead_qualification_automation",
+  "summary": "Boîte à devis volumineuse ; souhaite une qualification et un enregistrement CRM avant le suivi commercial.",
+  "fit_score": "B",
+  "score_basis": ["besoin clair", "horizon ce trimestre", "budget en exploration"],
+  "next_action": "human_review",
+  "alert": "slack_sales_triage"
+}</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt">
+      <section class="case-part" id="architecture">
+        <p class="case-label">06</p>
+        <h2>Architecture de workflow proposée</h2>
+        <p class="note-callout">Ce schéma est une conception pour une démo encore en développement. Ce n'est pas un workflow terminé ni testé.</p>
+        <div class="arch-diagram" role="img" aria-label="Flux proposé : collecte, synthèse IA, score, brouillon CRM et alerte humaine">
+          <svg viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="10" y="70" width="140" height="70" fill="#faf8fc" stroke="#4a3f66"/>
+            <text x="80" y="100" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14" fill="#2a2438">Formulaire</text>
+            <text x="80" y="120" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="12" fill="#5c556c">Collecte</text>
+            <path d="M150 105 H190" stroke="#6e5f8f" stroke-width="2"/>
+            <rect x="190" y="70" width="140" height="70" fill="#faf8fc" stroke="#4a3f66"/>
+            <text x="260" y="100" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14" fill="#2a2438">n8n</text>
+            <text x="260" y="120" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="12" fill="#5c556c">Orchestration</text>
+            <path d="M330 105 H370" stroke="#6e5f8f" stroke-width="2"/>
+            <rect x="370" y="70" width="140" height="70" fill="#d4cce3" stroke="#4a3f66"/>
+            <text x="440" y="100" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14" fill="#2a2438">Synthèse IA</text>
+            <text x="440" y="120" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="12" fill="#5c556c">Note structurée</text>
+            <path d="M510 105 H550" stroke="#6e5f8f" stroke-width="2"/>
+            <rect x="550" y="70" width="140" height="70" fill="#faf8fc" stroke="#4a3f66"/>
+            <text x="620" y="100" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14" fill="#2a2438">Règles</text>
+            <text x="620" y="120" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="12" fill="#5c556c">Score clair</text>
+            <path d="M690 90 H730" stroke="#6e5f8f" stroke-width="2"/>
+            <path d="M690 120 H730" stroke="#6e5f8f" stroke-width="2"/>
+            <rect x="730" y="30" width="150" height="60" fill="#faf8fc" stroke="#4a3f66"/>
+            <text x="805" y="55" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14" fill="#2a2438">Brouillon CRM</text>
+            <text x="805" y="73" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="12" fill="#5c556c">Notes / tableur</text>
+            <rect x="730" y="120" width="150" height="60" fill="#faf8fc" stroke="#4a3f66"/>
+            <text x="805" y="145" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14" fill="#2a2438">Alerte humaine</text>
+            <text x="805" y="163" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="12" fill="#5c556c">Slack / e-mail</text>
+          </svg>
+        </div>
+        <div class="arch-flow" aria-hidden="true">
+          <span>Collecte</span><span class="arrow">→</span>
+          <span>n8n</span><span class="arrow">→</span>
+          <span>Synthèse IA</span><span class="arrow">→</span>
+          <span>Score</span><span class="arrow">→</span>
+          <span>Brouillon CRM + alerte</span>
+        </div>
+      </section>
+    </section>
+
+    <section class="case-wrap case-part" id="tools">
+      <p class="case-label">07</p>
+      <h2>Outils et technologies</h2>
+      <ul>
+        <li>n8n — orchestration et branches du workflow</li>
+        <li>Webhook, formulaire ou e-mail — collecte des demandes</li>
+        <li>API de modèle d'IA — synthèse structurée et étiquettes suggérées</li>
+        <li>Google Sheets ou connecteur CRM — enregistrements en brouillon</li>
+        <li>Slack ou e-mail — alertes de triage</li>
+      </ul>
+    </section>
+
+    <section class="section-alt">
+      <section class="case-part" id="ai">
+        <p class="case-label">08</p>
+        <h2>Intégration IA</h2>
+        <p>
+          L'IA rédige une courte synthèse de qualification, une étiquette d'intention et des questions ouvertes. Le score d'adéquation utilise des règles explicites
+          (horizon, clarté du besoin, signaux sur l'entreprise) afin que l'équipe puisse modifier les seuils sans se fier
+          seulement à un score de modèle opaque. L'IA n'envoie aucune prise de contact sans validation.
+        </p>
+      </section>
+    </section>
+
+    <section class="case-wrap case-part" id="validation">
+      <p class="case-label">09</p>
+      <h2>Validation et gestion des erreurs</h2>
+      <ul>
+        <li>Exiger un nom et un e-mail (ou un autre champ de contact convenu) avant le score.</li>
+        <li>Écarter les messages vides et les schémas de spam évidents vers une file de faible priorité.</li>
+        <li>Relancer les échecs d'API temporaires ; alerter en cas d'échec répété.</li>
+        <li>Conserver la charge utile brute à côté de la note structurée pour l'audit.</li>
+      </ul>
+    </section>
+
+    <section class="section-alt">
+      <section class="case-part" id="review">
+        <p class="case-label">10</p>
+        <h2>Revue et validation humaines</h2>
+        <p>
+          Les prospects à forte adéquation et les cas ambigus notifient une personne. La personne accepte, modifie ou refuse la note CRM
+          avant toute séquence de relance. Le jugement commercial reste en place, et l'automatisation évite de rédiger la note depuis une page blanche.
+        </p>
+      </section>
+    </section>
+
+    <section class="case-wrap case-part" id="tests">
+      <p class="case-label">11</p>
+      <h2>Scénarios de test</h2>
+      <ul>
+        <li>Demande complète, intention claire, horizon et problème explicite.</li>
+        <li>Formulaire incomplet (e-mail seul, message vide).</li>
+        <li>Demande de support envoyée par erreur comme prospect commercial.</li>
+        <li>Envoi en double dans un court délai.</li>
+        <li>Échec d'écriture CRM ou Sheets, avec un chemin d'alerte.</li>
+      </ul>
+      <p class="note-callout">Les scénarios de test sont prévus. Aucun taux de réussite n'est indiqué tant que le workflow n'est pas construit et exécuté.</p>
+    </section>
+
+    <section class="section-alt">
+      <section class="case-part" id="results">
+        <p class="case-label">12</p>
+        <h2>Résultats et observations</h2>
+        <p><strong>Mesuré :</strong> rien pour l'instant — la démo n'est ni construite ni testée.</p>
+        <p><strong>Attendu (non mesuré) :</strong> des notes CRM plus homogènes et une visibilité plus rapide sur le triage des demandes.</p>
+        <p><strong>Estimations :</strong> non publiées tant qu'il n'existe pas d'exécutions d'exemple. Aucun taux de conversion ni gain de temps n'est inventé.</p>
+      </section>
+    </section>
+
+    <section class="case-wrap case-part" id="screenshots">
+      <p class="case-label">10</p>
+      <h2>Captures d'écran</h2>
+      <p>Aucune capture de workflow pour le moment. Elles seront ajoutées lorsqu'un scénario n8n testé existera.</p>
+    </section>
+
+    <section class="section-alt">
+      <section class="case-part" id="limitations">
+        <p class="case-label">11</p>
+        <h2>Limites</h2>
+        <ul>
+          <li>Le workflow n'est ni construit ni testé. Rien sur cette page n'est un résultat client mesuré.</li>
+          <li>Le choix du connecteur CRM dépend du projet ; une première démo peut enregistrer dans Sheets.</li>
+          <li>Les règles de score ont besoin de vrais exemples de demandes avant que les seuils soient fiables.</li>
+          <li>Les demandes multilingues demandent un prompt et une revue conçus explicitement.</li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="case-wrap case-part" id="improvements">
+      <p class="case-label">12</p>
+      <h2>Améliorations futures</h2>
+      <p>Terminer le workflow n8n, déposer un fichier JSON exportable, ajouter des demandes fictives de test et documenter les règles de score dans le dossier GitHub.</p>
+    </section>
+
+    <section class="section-alt">
+      <section class="case-part" id="repository">
+        <p class="case-label">13</p>
+        <h2>Dépôt GitHub</h2>
+        <p>Les notes de cette démo sont dans <code>demos/lead-qualification/</code>. Le fichier JSON qui s'y trouve est un placeholder, pas un export de workflow.</p>
+        <div class="case-actions">
+          <a class="btn btn-ghost" href="https://github.com/mayalasram/ai-automation-portfolio/tree/main/demos/lead-qualification" target="_blank" rel="noopener noreferrer">Dossier GitHub du projet</a>
+          <a class="text-link" href="../invoice-automation/">Étude de cas automatisation des factures</a>
+        </div>
+      </section>
+    </section>
+
+    <section class="case-wrap case-part" id="contact-cta">
+      <p class="case-label">14</p>
+      <h2>Discuter d'un workflow similaire</h2>
+      <p>Si la qualification des prospects ou les notes CRM sont le sujet, envoyez une courte description de la façon dont les demandes arrivent aujourd'hui.</p>
+      <div class="case-actions">
+        <a class="btn btn-primary" href="mailto:lasram.maja@gmail.com?subject=Demande%20de%20projet%20%E2%80%94%20qualification%20de%20prospects">Discuter d'un projet</a>
+        <a class="btn btn-ghost" href="../../#projects">Retour aux projets du portfolio</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Maja Lasram · Automatisation IA</p>
+    <p class="footer-aside"><a href="../../">Retour à l'accueil</a></p>
+  </footer>
+  <script src="../../../script.js?v=portfolio7" defer></script>
+</body>
+</html>

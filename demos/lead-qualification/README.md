@@ -11,7 +11,7 @@ n8n-based demo for inbound lead intake, AI-structured notes, transparent scoring
 
 ## Contents (planned)
 
-- `workflow.placeholder.json` — placeholder until a real n8n export exists
+- `workflow.placeholder.json` — placeholder only. The case study does not offer it as a download until a tested n8n export exists.
 - Sample (fictional) lead fixtures — not added yet
 - Scoring rule notes — in progress
 
