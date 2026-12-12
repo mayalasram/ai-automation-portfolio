@@ -46,7 +46,7 @@
     "sameAs": ["https://github.com/mayalasram/ai-automation-portfolio"]
   }
   </script>
-<link rel="stylesheet" href="client-first.css?v=3">
+<link rel="stylesheet" href="client-first.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -287,7 +287,7 @@
           <p class="demo-category">Customer Operations</p>
           <p class="demo-stack">n8n · AI integration · Webhooks · CRM · Google Sheets · Email or Slack</p>
           <a class="text-link" href="projects/lead-qualification/">View case study</a>
-        </article></div></details></section>
+        </article></div></details><div class="section-head"><h2>Interactive solution lab</h2><p>Try five local simulations, no sign-up required.</p></div><div class="service-grid lab-grid"><article class="service"><span class="offer-number">01</span><p class="section-kicker">Interactive simulation</p><h3>Customer support</h3><p>Ticket routing and escalation</p><a class="btn btn-primary" href="demos/solution-lab.html?demo=support&amp;lang=en">Try demo →</a></article><article class="service"><span class="offer-number">02</span><p class="section-kicker">Interactive simulation</p><h3>Lead qualification</h3><p>Transparent scoring and human review</p><a class="btn btn-primary" href="demos/solution-lab.html?demo=lead&amp;lang=en">Try demo →</a></article><article class="service"><span class="offer-number">03</span><p class="section-kicker">Interactive simulation</p><h3>Business dashboard</h3><p>Profit and margin calculations</p><a class="btn btn-primary" href="demos/solution-lab.html?demo=dashboard&amp;lang=en">Try demo →</a></article><article class="service"><span class="offer-number">04</span><p class="section-kicker">Interactive simulation</p><h3>Knowledge assistant</h3><p>Search with sample source references</p><a class="btn btn-primary" href="demos/solution-lab.html?demo=knowledge&amp;lang=en">Try demo →</a></article><article class="service"><span class="offer-number">05</span><p class="section-kicker">Interactive simulation</p><h3>Premium website</h3><p>Three interactive visual identities</p><a class="btn btn-primary" href="demos/solution-lab.html?demo=web&amp;lang=en">Try demo →</a></article></div></section>
 
     <!-- 5. Skills -->
     <details class="client-details"><summary>Explore my technical skills</summary><section class="section section-alt" id="skills">
@@ -479,27 +479,7 @@
     </section></details>
 
     <!-- 6. About and experience -->
-    <section class="section" id="about">
-      <div class="section-head">
-        <p class="section-kicker">About</p>
-        <h2>Business experience, applied to automation</h2>
-        <p class="section-copy">
-          I am a multidisciplinary professional specializing in workflow automation, AI integration, and practical digital solutions.
-        </p>
-        <p class="section-copy">
-          With over five years of experience across international customer service, technical support, sales support, and customer operations, I have developed a practical understanding of business processes, customer needs, technical challenges, and operational efficiency.
-        </p>
-        <p class="section-copy">
-          My academic background combines computer science, database management, business administration, marketing, business analytics, communication, and audiovisual production.
-        </p>
-        <p class="section-copy">
-          Today, I bring these disciplines together through automation, AI-assisted workflows, API integrations, and web development.
-        </p>
-        <p class="section-copy">
-          My approach is to understand the business problem before choosing the technology, build reliable solutions, and make systems accessible to the people who use them.
-        </p>
-      </div>
-      <h3 class="section-kicker block-label" id="experience">Professional experience</h3>
+    <section class="section" id="about"><div class="section-head"><p class="section-kicker">About</p><h2>Business experience behind every project</h2><p>Over five years in international customer operations, technical support, sales and training. I combine customer understanding, marketing, data analysis and digital production.</p></div><div class="service-grid offer-grid"><article class="service"><h3>Professional experience</h3><p>Transcom · 5CA · Foundever · Concentrix</p><p>Support, troubleshooting and team onboarding.</p></article><article class="service"><h3>Education</h3><p>Tunis Business School — Marketing &amp; Business Analytics</p><p>Utica — Communication &amp; Mass Media</p><p>ESAD — Sound &amp; Mixing</p><p>Computer science baccalaureate</p></article><article class="service"><h3>Communication</h3><p>English, French, Arabic. Intermediate Serbian.</p><p>Thomas Jefferson Scholarship · Employee of the Year, French Region (Foundever).</p></article></div><details class="client-details"><summary>Detailed experience</summary><h3 class="section-kicker block-label" id="experience">Professional experience</h3>
       <ul class="role-list">
         <li class="role-card">
           <h4>Transcom</h4>
@@ -537,7 +517,7 @@
       <p class="section-copy after-list">
         Academic and professional experience across Tunisia, Serbia, and the United States.
       </p>
-    </section>
+    </details></section>
 
     <!-- 7. Education -->
     <details class="client-details"><summary>Academic background</summary><section class="section section-alt" id="education">
@@ -764,7 +744,7 @@
         
       </div>
     </section>
-  </main>
+  <aside id="owner-review" hidden class="owner-review"><h2>To complete — owner review</h2><p>Professional photo · authorized client testimonial · Upwork and LinkedIn URLs · verified badges · approved pricing · real outcome metrics · integration tests.</p></aside></main>
 
   <footer class="site-footer">
     <p>© <span id="year"></span> Maja Lasram · AI Automation &amp; Workflow Specialist</p>
@@ -776,5 +756,5 @@
   </footer>
 
   <script src="script.js?v=portfolio7" defer></script>
-<script src="studio.js" defer></script></body>
+<script src="studio.js" defer></script><script>if(new URLSearchParams(location.search).get('review')==='1')document.getElementById('owner-review').hidden=false;</script></body>
 </html>
