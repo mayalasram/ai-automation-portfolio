@@ -1,0 +1,31 @@
+# Website DNA — v1.0
+
+12 December 2026 | Client-first visual system
+
+## Identity & purpose
+
+Maja Lasram — practical websites, booking systems and business automation. Audience: nontechnical small business owners first, technical evaluators second. Voice: clear, warm, factual, no jargon before benefits. Never invent testimonials, savings or test results.
+
+## Visual tokens
+
+Lavender background #EBE6F2; paper #F5F1F8; light surface #FAF8FC; ink #2A2438; muted #5C556C; border #C4BBD4; violet #8B7AAF; deep violet #4A3F66; story dark #211C30; mint success #82D9AC. Space Grotesk body/display, Exo 2 navigation. Cards 18px radius; restrained grain; 1180px maximum content width. Mint on dark surfaces, not as small text on white.
+
+## Page hierarchy
+
+Hero → services → project stories → process → about → contact. Technical tools and skills are optional expandable sections. Project cards: status, title, one benefit sentence, inline story, optional evidence. Two columns desktop, one mobile. Keep existing evidence and case-study links. No autoplay sound; user controls playback. Reduced-motion support. No real client data in demos.
+
+## Story template
+
+Problem → options → solution → development → demonstration → outcome or next step. Bilingual EN/FR, local simulation, no backend calls. Distinguish client projects, tested prototypes and proposed work. Do not present reenacted dialogue as actual quotations.
+
+## Publishing checklist
+
+Check mobile and desktop, keyboard focus, contrast, reduced motion, language parity, working links, privacy, asset sizes, evidence labels and no invented results. Keep HTML/CSS/JS modular; update this document and GitHub DNA on each approved change. Verify production after deployment.
+
+## Research rationale
+
+Progressive disclosure: https://www.nngroup.com/articles/progressive-disclosure/ — show core information first and defer advanced details. Stanford credibility guidelines: https://credibility.stanford.edu/guidelines/index.html — appropriate visual design, usefulness, verifiable claims and contact information support credibility. These are general principles, not proof of increased conversion on this site.
+
+## Version history
+
+v1.0 — 12 December 2026: preserved lavender identity, added client-first shared CSS, two inline stories and optional invoice evidence. Browser and production validation pending.
