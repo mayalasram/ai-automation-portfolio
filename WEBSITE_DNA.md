@@ -36,3 +36,6 @@ v1.0 — 12 December 2026: preserved lavender identity, added client-first share
 
 ## v1.2 — Client conversion audit
 Lead with three clear offers and deliverables; show project role and evidence before optional inline stories; preserve technical details behind disclosure. Remove public placeholders, keep project status consistent, respect marketplace messaging rules, never invent testimonials or commercial metrics. Source: https://www.upwork.com/resources/portfolio-guide . Production rendering pending.
+
+## v1.3 — Buyer-oriented evidence and owner review
+Five bilingual local simulations in demos/solution-lab.html; clearly distinguish rules and sample data from live AI or external integrations. Concise professional background emphasizes customer operations, technical support, training, education and verified-by-owner achievements. Red owner checklist accessible with ?review=1 (public URL, not authentication). No fabricated pricing or testimonials. Research: https://www.nngroup.com/reports/b2b-websites-usability/ ; https://www.nngroup.com/articles/b2b-trust-from-b2c/ ; https://staging.clutch.co/report/b2b-buying-process-how-businesses-purchase-b2b-services-software . Browser testing pending.
