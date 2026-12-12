@@ -46,7 +46,7 @@
     "sameAs": ["https://github.com/mayalasram/ai-automation-portfolio"]
   }
   </script>
-<link rel="stylesheet" href="../client-first.css?v=3">
+<link rel="stylesheet" href="../client-first.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -287,7 +287,7 @@
           <p class="demo-category">Opérations clients</p>
           <p class="demo-stack">n8n · intégration IA · webhooks · CRM · Google Sheets · e-mail ou Slack</p>
           <a class="text-link" href="projects/lead-qualification/">Voir l'étude de cas</a>
-        </article></div></details></section>
+        </article></div></details><div class="section-head"><h2>Laboratoire interactif</h2><p>Essayez cinq simulations locales, sans inscription.</p></div><div class="service-grid lab-grid"><article class="service"><span class="offer-number">01</span><p class="section-kicker">Simulation interactive</p><h3>Support client</h3><p>Tri et escalade des demandes</p><a class="btn btn-primary" href="../demos/solution-lab.html?demo=support&amp;lang=fr">Essayer →</a></article><article class="service"><span class="offer-number">02</span><p class="section-kicker">Simulation interactive</p><h3>Qualification de prospects</h3><p>Score transparent et revue humaine</p><a class="btn btn-primary" href="../demos/solution-lab.html?demo=lead&amp;lang=fr">Essayer →</a></article><article class="service"><span class="offer-number">03</span><p class="section-kicker">Simulation interactive</p><h3>Tableau de bord</h3><p>Calcul du résultat et de la marge</p><a class="btn btn-primary" href="../demos/solution-lab.html?demo=dashboard&amp;lang=fr">Essayer →</a></article><article class="service"><span class="offer-number">04</span><p class="section-kicker">Simulation interactive</p><h3>Assistant documentaire</h3><p>Recherche avec références fictives</p><a class="btn btn-primary" href="../demos/solution-lab.html?demo=knowledge&amp;lang=fr">Essayer →</a></article><article class="service"><span class="offer-number">05</span><p class="section-kicker">Simulation interactive</p><h3>Vitrine web premium</h3><p>Trois identités visuelles interactives</p><a class="btn btn-primary" href="../demos/solution-lab.html?demo=web&amp;lang=fr">Essayer →</a></article></div></section>
 
     <!-- 5. Skills -->
     <details class="client-details"><summary>Explorer mes compétences techniques</summary><section class="section section-alt" id="skills">
@@ -479,27 +479,7 @@
     </section></details>
 
     <!-- 6. About and experience -->
-    <section class="section" id="about">
-      <div class="section-head">
-        <p class="section-kicker">À propos</p>
-        <h2>Une expérience métier appliquée à l'automatisation</h2>
-        <p class="section-copy">
-          Professionnelle au parcours pluridisciplinaire, je me spécialise dans l'automatisation des workflows, l'intégration de l'intelligence artificielle et le développement de solutions numériques concrètes.
-        </p>
-        <p class="section-copy">
-          Forte de plus de cinq années d'expérience dans des environnements internationaux, notamment en relation client, support technique, assistance commerciale et opérations clients, j'ai développé une compréhension pratique des processus métier, des besoins des entreprises et des problématiques opérationnelles.
-        </p>
-        <p class="section-copy">
-          Mon parcours académique associe informatique, gestion de bases de données, administration des entreprises, marketing, analyse de données, communication et production audiovisuelle.
-        </p>
-        <p class="section-copy">
-          Aujourd'hui, je réunis ces compétences à travers l'automatisation, les intégrations API, les workflows assistés par IA et le développement web.
-        </p>
-        <p class="section-copy">
-          Mon approche consiste à comprendre les besoins avant de choisir les technologies, afin de concevoir des solutions fiables, utiles et accessibles.
-        </p>
-      </div>
-      <h3 class="section-kicker block-label" id="experience">Expérience professionnelle</h3>
+    <section class="section" id="about"><div class="section-head"><p class="section-kicker">À propos</p><h2>Une expérience métier au service de vos projets</h2><p>Plus de cinq ans en support client international, assistance technique, vente et formation. Je combine compréhension des utilisateurs, marketing, analyse de données et création digitale.</p></div><div class="service-grid offer-grid"><article class="service"><h3>Expérience professionnelle</h3><p>Transcom · 5CA · Foundever · Concentrix</p><p>Support, diagnostic et accompagnement des équipes.</p></article><article class="service"><h3>Formation</h3><p>Tunis Business School — Marketing &amp; Business Analytics</p><p>Utica — Communication &amp; Mass Media</p><p>ESAD — Son et mixage</p><p>Baccalauréat informatique</p></article><article class="service"><h3>Communication</h3><p>Français, anglais, arabe. Serbe intermédiaire.</p><p>Bourse Thomas Jefferson · Employée de l’année, région française (Foundever).</p></article></div><details class="client-details"><summary>Expérience détaillée</summary><h3 class="section-kicker block-label" id="experience">Expérience professionnelle</h3>
       <ul class="role-list">
         <li class="role-card">
           <h4>Transcom</h4>
@@ -537,7 +517,7 @@
       <p class="section-copy after-list">
         Expérience académique et professionnelle entre la Tunisie, la Serbie et les États-Unis.
       </p>
-    </section>
+    </details></section>
 
     <!-- 7. Education -->
     <details class="client-details"><summary>Parcours académique</summary><section class="section section-alt" id="education">
@@ -764,7 +744,7 @@
         
       </div>
     </section>
-  </main>
+  <aside id="owner-review" hidden class="owner-review"><h2>À compléter — revue propriétaire</h2><p>Photo professionnelle · témoignage client autorisé · liens Upwork et LinkedIn · badges vérifiés · tarifs approuvés · mesures réelles · tests des intégrations.</p></aside></main>
 
   <footer class="site-footer">
     <p>© <span id="year"></span> Maja Lasram · Spécialiste en automatisation IA</p>
@@ -776,5 +756,5 @@
   </footer>
 
   <script src="../script.js?v=portfolio7" defer></script>
-<script src="../studio.js" defer></script></body>
+<script src="../studio.js" defer></script><script>if(new URLSearchParams(location.search).get('review')==='1')document.getElementById('owner-review').hidden=false;</script></body>
 </html>
