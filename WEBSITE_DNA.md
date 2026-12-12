@@ -29,3 +29,7 @@ Progressive disclosure: https://www.nngroup.com/articles/progressive-disclosure/
 ## Version history
 
 v1.0 — 12 December 2026: preserved lavender identity, added client-first shared CSS, two inline stories and optional invoice evidence. Browser and production validation pending.
+
+## v1.1 — Studio edition
+
+12 December 2026. Dark plum #211C30 hero and contact band contrast with lavender content. Signature mint #82D9AC is the primary action color on dark surfaces. Use original SVG interface illustrations, a manually controlled three-slide carousel, visible selected states, keyboard navigation, reduced-motion-aware hover/press feedback, and a project selector that prepares a mailto draft. Preserve side-by-side project stories and optional evidence. No automatic carousel rotation, fake testimonials or new paid dependencies. Browser and production validation pending.
