@@ -39,3 +39,6 @@ Lead with three clear offers and deliverables; show project role and evidence be
 
 ## v1.3 — Buyer-oriented evidence and owner review
 Five bilingual local simulations in demos/solution-lab.html; clearly distinguish rules and sample data from live AI or external integrations. Concise professional background emphasizes customer operations, technical support, training, education and verified-by-owner achievements. Red owner checklist accessible with ?review=1 (public URL, not authentication). No fabricated pricing or testimonials. Research: https://www.nngroup.com/reports/b2b-websites-usability/ ; https://www.nngroup.com/articles/b2b-trust-from-b2c/ ; https://staging.clutch.co/report/b2b-buying-process-how-businesses-purchase-b2b-services-software . Browser testing pending.
+
+## v1.3.1 — Public editorial reminders
+Owner explicitly requested visible red placeholders during portfolio preparation. Show reminders in relevant sections and consolidated checklist without review query parameter. Remove each when verified content is supplied; remove remaining public reminders before formal launch if owner approves.
